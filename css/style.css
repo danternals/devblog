@@ -1,0 +1,146 @@
+/* css/style.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0b0b0f;
+  color: #e8e8f0;
+  line-height: 1.6;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background: rgba(11, 11, 15, 0.95);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #1e1e2e;
+}
+
+.nav-brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #f6821f; /* Cloudflare orange */
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: #e8e8f0;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover { color: #f6821f; }
+
+#hero {
+  padding: 8rem 5% 6rem;
+  max-width: 800px;
+}
+
+#hero h1 {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+#hero h2 {
+  font-size: 1.5rem;
+  color: #00d4ff;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+#hero p {
+  font-size: 1.1rem;
+  color: #9090a8;
+  margin-bottom: 2rem;
+  max-width: 600px;
+}
+
+.hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+.btn-primary {
+  background: #f6821f;
+  color: #0b0b0f;
+  padding: 0.75rem 2rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: opacity 0.2s;
+}
+
+.btn-primary:hover { opacity: 0.85; }
+
+.btn-secondary {
+  border: 1px solid #f6821f;
+  color: #f6821f;
+  padding: 0.75rem 2rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+section {
+  padding: 5rem 5%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+section h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 2rem;
+  border-left: 4px solid #f6821f;
+  padding-left: 1rem;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  background: #1a1a28;
+  border: 1px solid #1e1e2e;
+  border-radius: 8px;
+  padding: 1.5rem;
+  transition: border-color 0.2s;
+}
+
+.project-card:hover { border-color: #f6821f; }
+
+.project-card h3 { font-size: 1.1rem; margin-bottom: 0.75rem; }
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.project-tags span {
+  background: rgba(246, 130, 31, 0.1);
+  border: 1px solid rgba(246, 130, 31, 0.3);
+  color: #f6821f;
+  padding: 0.2rem 0.6rem;
+  border-radius: 3px;
+  font-size: 0.8rem;
+}
+
+.project-links { display: flex; gap: 1rem; margin-top: 1rem; }
+.project-links a { color: #f6821f; text-decoration: none; font-size: 0.9re
